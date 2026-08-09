@@ -1,0 +1,6 @@
+{
+  "name": "RMFitnesSo",
+  "description": "Next-Gen Anime Cyberpunk AI Fitness App with live pose tracking camera, 1v1 PvP pushup battles, ranked titles, daily transformation log, and spiritual Panic Mode.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

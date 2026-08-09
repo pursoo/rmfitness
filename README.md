@@ -1,2 +1,20 @@
-# rmfitness
-RMFitnesSo एक साधारण फिटनेस ऐप नहीं, बल्कि एनिमे और साइबरपंक (Anime &amp; Cyberpunk) थीम पर आधारित एक क्रांतिकारी AI Workout System है। यह ऐप आपके दैनिक वर्कआउट को एक हाई-टेक एनिमे आरपीजी (RPG) गेम में बदल देता है, जहाँ आप हर पुशअप और वर्कआउट के साथ खुद को एक S-Rank फाइटर की तरह मजबूत बना सकते हैं और अपने लेवल को अपग्रेड कर सकते हैं।
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/7f6908af-51e5-4d9e-bd33-671eee02115a
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
